@@ -1,0 +1,23 @@
+/* =====================
+   TABLET CSS
+===================== */
+
+.hero-text h1 {
+  font-size: 36px;
+}
+
+.hero-text p {
+  font-size: 16px;
+}
+
+.section-title {
+  font-size: 1.6rem;
+}
+
+.project-item img {
+  height: 150px;
+}
+
+#profile-sections .section-box {
+  padding: 18px;
+}
